@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Demo logs
+.demo-logs/
+
+# Key material and credentials must never be committed
+.keys/
+*.pem
+*.key
+*.p12
+credentials*.json
+.env
